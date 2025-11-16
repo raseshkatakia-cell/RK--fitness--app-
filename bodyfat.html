@@ -1,0 +1,15 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Body Fat - RK Fitness</title>
+<link rel="stylesheet" href="../css/style.css"></head><body>
+<nav class="topnav">Body Fat % (US Navy)</nav>
+<div class="container"><a class="back" href="../index.html">← Home</a>
+  <div class="card"><h2>US Navy Estimate</h2>
+  <label>Waist (cm)</label><input id="waist" type="number">
+  <label>Neck (cm)</label><input id="neck" type="number">
+  <label>Height (cm)</label><input id="height" type="number">
+  <button onclick="calc()">Calculate</button>
+  <div id="out" class="result"></div></div></div>
+<script>
+function calc(){ const waist=+document.getElementById('waist').value, neck=+document.getElementById('neck').value, h=+document.getElementById('height').value; if(!waist||!neck||!h){alert('Enter values');return;} const bf = 86.010 * Math.log10(waist-neck) - 70.041 * Math.log10(h) + 30.30; document.getElementById('out').innerHTML='Body Fat %: <b>'+bf.toFixed(1)+'%</b>'; }
+</script>
+</body></html>

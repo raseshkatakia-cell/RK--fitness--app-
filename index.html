@@ -1,0 +1,31 @@
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RK Fitness</title>
+<link rel="stylesheet" href="css/style.css"><link rel="manifest" href="manifest.json"></head><body>
+<div id="splash" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#4A00E0,#8E2DE2);z-index:9999">
+  <div style="text-align:center;color:white">
+    <img src="images/logo-192.png" style="width:140px;border-radius:18px;filter:drop-shadow(0 8px 30px rgba(0,0,0,0.6))">
+    <h1 style="margin:12px 0 0">RK FITNESS</h1>
+  </div>
+</div>
+<nav class="topnav"><img src="images/logo-192.png" class="logo">RK FITNESS <button id="installBtn" onclick="tryInstall()" style="display:none;margin-left:12px" class="btn">Install</button></nav>
+<div class="container">
+  <div style="text-align:center;margin-top:18px">
+    <a class="circle-btn" href="calculators/bmi.html">📊<div class="small">Calculators</div></a>
+    <a class="circle-btn" href="workouts/level1.html">🏋️<div class="small">Workouts</div></a>
+    <a class="circle-btn" href="ai-diet/index.html">🍽️<div class="small">AI Diet</div></a>
+    <a class="circle-btn" href="about.html">ℹ️<div class="small">About</div></a>
+  </div>
+  <div style="margin-top:30px" class="card">
+    <h2>Quick Tools</h2>
+    <div class="grid">
+      <a class="card" href="calculators/bmi.html">BMI</a>
+      <a class="card" href="calculators/bmr.html">BMR</a>
+      <a class="card" href="calculators/tdee.html">TDEE</a>
+      <a class="card" href="calculators/bodyfat.html">Body Fat %</a>
+    </div>
+  </div>
+</div>
+<footer class="footer">Made by RK Fitness • Contact: rkfitness81@gmail.com</footer>
+<script src="js/app.js"></script>
+<script>setTimeout(()=>{document.getElementById('splash').style.display='none';},1400);</script>
+</body></html>

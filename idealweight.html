@@ -1,0 +1,14 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ideal Weight - RK Fitness</title>
+<link rel="stylesheet" href="../css/style.css"></head><body>
+<nav class="topnav">Ideal Weight</nav>
+<div class="container"><a class="back" href="../index.html">← Home</a>
+  <div class="card"><h2>Devine Formula</h2>
+  <label>Height (cm)</label><input id="h" type="number">
+  <label>Gender</label><select id="g"><option value="m">Male</option><option value="f">Female</option></select>
+  <button onclick="calc()">Calculate</button>
+  <div id="out" class="result"></div></div></div>
+<script>
+function calc(){ const h=+document.getElementById('h').value, g=document.getElementById('g').value; if(!h){alert('Enter height');return;} const inches=h/2.54; let base= g==='m'?50:45.5; const extra=Math.max(0,inches-60)*2.3; const iw=base+extra; document.getElementById('out').innerHTML='Ideal Weight ≈ <b>'+iw.toFixed(1)+' kg</b>'; }
+</script>
+</body></html>

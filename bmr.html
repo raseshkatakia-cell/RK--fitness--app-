@@ -1,0 +1,16 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BMR - RK Fitness</title>
+<link rel="stylesheet" href="../css/style.css"></head><body>
+<nav class="topnav">BMR Calculator</nav>
+<div class="container"><a class="back" href="../index.html">← Home</a>
+  <div class="card"><h2>BMR (Mifflin-St Jeor)</h2>
+  <label>Age</label><input id="age" type="number">
+  <label>Weight (kg)</label><input id="w" type="number">
+  <label>Height (cm)</label><input id="h" type="number">
+  <label>Gender</label><select id="g"><option value="m">Male</option><option value="f">Female</option></select>
+  <button onclick="calc()">Calculate BMR</button>
+  <div id="out" class="result"></div></div></div>
+<script>
+function calc(){ const a=+document.getElementById('age').value,w=+document.getElementById('w').value,h=+document.getElementById('h').value,g=document.getElementById('g').value; if(!a||!w||!h){alert('Enter valid values');return;} const b = g==='m' ? 88.36 + (13.4*w) + (4.8*h) - (5.7*a) : 447.6 + (9.2*w) + (3.1*h) - (4.3*a); document.getElementById('out').innerHTML='BMR: <b>'+Math.round(b)+'</b> kcal/day'; }
+</script>
+</body></html>

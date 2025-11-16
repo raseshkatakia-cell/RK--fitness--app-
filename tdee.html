@@ -1,0 +1,14 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TDEE - RK Fitness</title>
+<link rel="stylesheet" href="../css/style.css"></head><body>
+<nav class="topnav">TDEE Calculator</nav>
+<div class="container"><a class="back" href="../index.html">← Home</a>
+  <div class="card"><h2>TDEE</h2>
+  <label>Enter your BMR (kcal)</label><input id="bmr" type="number">
+  <label>Activity Level</label><select id="act"><option value="1.2">Sedentary</option><option value="1.375">Light</option><option value="1.55">Moderate</option><option value="1.725">Very Active</option></select>
+  <button onclick="calc()">Calculate</button>
+  <div id="out" class="result"></div></div></div>
+<script>
+function calc(){ const b=+document.getElementById('bmr').value; const m=+document.getElementById('act').value; if(!b){alert('Enter BMR');return;} document.getElementById('out').innerHTML='TDEE: <b>'+Math.round(b*m)+'</b> kcal/day'; }
+</script>
+</body></html>
